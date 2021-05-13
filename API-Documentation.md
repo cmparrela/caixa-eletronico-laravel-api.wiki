@@ -325,4 +325,4 @@ URL: http://localhost/transactions
 
 ---
 [Back to top](#caixa-eletronico)
-> Made with &#9829; by [thedevsaddam](https://github.com/thedevsaddam) | Generated at: 2021-05-12 23:25:13 by [docgen](https://github.com/thedevsaddam/docgen)
+> Generated at: 2021-05-12 23:25:13 by [docgen](https://github.com/thedevsaddam/docgen)
